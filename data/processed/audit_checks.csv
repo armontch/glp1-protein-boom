@@ -1,0 +1,10 @@
+what,n,r,p
+P with no control,48,-0.6917,0.0
+P with income,48,-0.3617,0.0128
+P with young,48,-0.6898,0.0
+"Q smallest gap we could detect; cutoff states used ['CA', 'NH', 'PA', 'SC']",50,0.5738,
+Q same check on multivitamins (should be zero),50,-0.1222,0.2914
+"R comparison: peptides and umbrella, 2019 to 2022",48,0.2902,0.1118
+"R comparison: peptides and ice cream, 2019 to 2022",48,0.2642,0.1088
+"R comparison: peptides and multivitamin, 2019 to 2022",48,-0.2047,0.2254
+"R comparison: peptides and cookies, 2019 to 2022",48,-0.3338,0.063

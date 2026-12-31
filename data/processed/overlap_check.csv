@@ -1,0 +1,25 @@
+a,b,n,r,p
+Protein Tilt (as built),whey score,20,0.83811,0.00042
+Protein Tilt (as built),price premium,20,-0.53182,0.0689
+Protein Tilt (as built),"stocks in pounds, falling",20,0.62931,0.03965
+Protein Tilt (as built),score without output (premium and stocks),20,0.13417,0.63551
+Tilt without whey,whey score,20,0.70379,0.00525
+Tilt without whey,price premium,20,-0.48314,0.08152
+Tilt without whey,"stocks in pounds, falling",20,0.56366,0.04935
+Tilt without whey,score without output (premium and stocks),20,0.1112,0.68781
+cottage cheese and yogurt only,whey score,20,0.34481,0.37179
+cottage cheese and yogurt only,price premium,20,-0.58724,0.06805
+cottage cheese and yogurt only,"stocks in pounds, falling",20,0.56517,0.14267
+cottage cheese and yogurt only,score without output (premium and stocks),20,-0.02421,0.9368
+treats only (falling),whey score,20,0.40233,0.16652
+treats only (falling),price premium,20,0.00339,0.9905
+treats only (falling),"stocks in pounds, falling",20,0.09171,0.77548
+treats only (falling),score without output (premium and stocks),20,0.12634,0.64316
+whey output only,whey score,20,0.95183,2e-05
+whey output only,price premium,20,-0.71289,0.01405
+whey output only,"stocks in pounds, falling",20,0.79717,0.00932
+whey output only,score without output (premium and stocks),20,0.1182,0.69791
+butter and sour cream against treats,whey score,20,0.50503,0.05987
+butter and sour cream against treats,price premium,20,-0.14953,0.60056
+butter and sour cream against treats,"stocks in pounds, falling",20,0.28086,0.34064
+butter and sour cream against treats,score without output (premium and stocks),20,0.17581,0.50479

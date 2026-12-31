@@ -1,0 +1,13 @@
+food,early,late,times
+protein water,12.34,17.48,1.42
+protein yogurt,5.63,15.39,2.73
+protein coffee,5.81,11.91,2.05
+protein pasta,2.39,8.18,3.43
+protein bread,5.63,8.08,1.43
+protein pancakes,6.33,6.06,0.96
+protein chips,3.08,5.46,1.77
+protein ice cream,1.84,5.0,2.72
+protein cookies,5.63,4.42,0.78
+protein cereal,2.63,3.34,1.27
+protein soda,0.0,1.01,inf
+protein popcorn,0.0,0.56,inf

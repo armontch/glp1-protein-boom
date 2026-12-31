@@ -1,0 +1,4 @@
+test,a,b,n,r,p,p_corrected,passed,level_match
+L2,glp1_index,creep,26,0.1829,0.6831,1.0,False,0.8872
+M2,creep,squeeze,21,0.2245,0.4872,1.0,False,0.8165
+N,glp1_index,squeeze,19,-0.2092,0.6076,1.0,False,0.6996

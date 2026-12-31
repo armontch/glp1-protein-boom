@@ -1,0 +1,6 @@
+test,name,n,unit,measure,result,p,expected_sign,halves,period,p_corrected,direction_ok,both_halves,passed
+A,Whey as a forecast,269,months,correlation,-0.0006,0.996,-1,"[0.18, -0.22]",Apr 2004 to Aug 2026,1.0,True,False,False
+B,A trading rule,271,months,points a month,1.2346,0.2008,1,"[0.01, 2.3]",May 2004 to Nov 2026,0.8032,True,True,False
+C,Results days,13,jumps,points over 60 days,1.1619,0.7474,1,,2017 to 2026,1.0,True,,False
+D,Who moves first,7,half-years,correlation,0.7234,0.0673,1,,H1 2023 to H1 2026,0.3363,True,,False
+E,GLP-1s and whey,16,quarters,correlation,-0.3094,0.2415,1,,2022Q1 to 2025Q4,0.8032,False,,False

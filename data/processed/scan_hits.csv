@@ -1,0 +1,21 @@
+scan,change,a,b,delay_months,r_search,p_search,n_check,r_check,p_check,p_corrected,passed,r_drop3,p_drop3,r_rank,p_rank,r_control,p_control,sturdy,source_a,source_b
+All trends,monthly,search: high protein,search: vitamin c,0,-0.5997760424597378,6.665554694807184e-07,36,0.8348397961322263,2.1264563360008298e-07,0.0,False,,,,,,,,Google,Google
+All trends,monthly,search: high protein,search: creatine,0,0.511346908390661,2.9764493619843366e-05,36,0.830475455675505,7.480890094568312e-07,1e-05,True,0.78474,2e-05,0.80667,0.0,0.81171,0.0,True,Google,Google
+All trends,monthly,price: EU high-protein whey,exports: EU high-protein whey,0,-0.5599467653168185,9.019464857605259e-06,34,-0.31452976876050043,0.14382076650468933,1.0,False,,,,,,,,Eurostat,Eurostat
+All trends,monthly,search: high protein,search: soda,1,-0.5827837286619104,4.634038963247714e-06,35,0.2850075427660993,0.17704656158033957,1.0,False,,,,,,,,Google,Google
+All trends,monthly,search: soda,search: vitamin c,-1,0.529789320246316,2.294234909388482e-05,35,0.2753143668808227,0.19288467555137231,1.0,False,,,,,,,,Google,Google
+All trends,monthly,output: cottage,output: sour_cream,0,0.5823801661483037,8.355677474835563e-06,34,0.33124612112252866,0.2129108755295065,1.0,False,,,,,,,,USDA output,USDA output
+All trends,monthly,search: vitamin c,price: EU high-protein whey,4,-0.5892020130654848,3.4313098485193394e-06,30,0.2526811835333796,0.2968207666185651,1.0,False,,,,,,,,Google,Eurostat
+All trends,monthly,search: ground beef,search: cookies,0,0.655994576398604,3.6336620113506115e-08,36,-0.23045342306643912,0.2997572077292027,1.0,False,,,,,,,,Google,Google
+All trends,monthly,search: vitamin c,price: beef,2,0.6323532578062455,1.0120286581620378e-07,31,0.2116412866278971,0.37039630492748093,1.0,False,,,,,,,,Google,BLS prices
+All trends,monthly,search: chicken breast,search: cookies,0,0.6592177538925713,2.1416032008507015e-08,36,-0.15773778152818657,0.4843306917049557,1.0,False,,,,,,,,Google,Google
+All trends,monthly,output: cottage,volume: wine,0,0.5667505059655527,2.110246834432009e-05,33,0.09818623354804032,0.7096347183568014,1.0,False,,,,,,,,USDA output,TTB
+All trends,monthly,search: soda,price: EU high-protein whey,3,-0.6131639138777062,3.216638693884445e-06,31,-0.06692635647312248,0.7792121426918516,1.0,False,,,,,,,,Google,Eurostat
+All trends,monthly,search: cookies,search: vitamin c,-1,0.5675074609073528,3.762411783361823e-06,35,-0.04775681554905655,0.8246283429510062,1.0,False,,,,,,,,Google,Google
+All trends,monthly,search: vitamin c,search: umbrella,5,0.576282318427861,4.722835660411781e-06,31,0.050150315977054126,0.8336916323844952,1.0,False,,,,,,,,Google,Google
+All trends,monthly,search: cookies,price: bakery,0,0.5147164075922607,2.5825385399442995e-05,33,-0.025814477646442104,0.9132631702322231,1.0,False,,,,,,,,Google,BLS prices
+All trends,monthly,output: butter,exports: EU high-protein whey,3,0.5614143145264588,1.8461646409457863e-05,31,0.024659591345597764,0.9230460293767443,1.0,False,,,,,,,,USDA output,Eurostat
+All trends,monthly,search: protein powder,price: EU high-protein whey,4,0.5798680099424152,1.797838565743056e-05,30,-0.025242392730862352,0.9254172247425364,1.0,False,,,,,,,,Google,Eurostat
+All trends,monthly,search: protein powder,search: umbrella,5,-0.5495937770108299,1.9835497911426095e-05,31,0.01937790751663879,0.9353721565417299,1.0,False,,,,,,,,Google,Google
+All trends,monthly,search: chicken breast,search: soda,0,0.546210017783521,1.2135576606675208e-05,36,0.01524235151798566,0.9424570803726761,1.0,False,,,,,,,,Google,Google
+All trends,monthly,output: butter,price: EU high-protein whey,3,-0.7466866421726975,1.6810409073799104e-10,31,0.008827154649922403,0.9705369271629656,1.0,False,,,,,,,,USDA output,Eurostat

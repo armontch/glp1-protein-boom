@@ -1,0 +1,201 @@
+pair,a,b,delay,n,r,p
+GLP-1 and protein,index,Protein Creep,0,26,0.1819,0.6847
+GLP-1 and protein,index,Protein Creep,1,26,0.2064,0.5647
+GLP-1 and protein,index,Protein Creep,2,25,0.2316,0.5072
+GLP-1 and protein,index,Protein Creep,3,24,0.3259,0.4128
+GLP-1 and protein,index,Protein Creep,4,23,0.3509,0.3508
+GLP-1 and protein,index,everyday foods against treats,0,26,0.2523,0.5217
+GLP-1 and protein,index,everyday foods against treats,1,26,0.2499,0.3053
+GLP-1 and protein,index,everyday foods against treats,2,25,0.1276,0.6177
+GLP-1 and protein,index,everyday foods against treats,3,24,0.1236,0.6452
+GLP-1 and protein,index,everyday foods against treats,4,23,0.0799,0.7651
+GLP-1 and protein,index,everyday foods alone,0,26,0.1706,0.6807
+GLP-1 and protein,index,everyday foods alone,1,26,0.1235,0.6322
+GLP-1 and protein,index,everyday foods alone,2,25,-0.0147,0.9525
+GLP-1 and protein,index,everyday foods alone,3,24,-0.002,0.993
+GLP-1 and protein,index,everyday foods alone,4,23,-0.0172,0.955
+GLP-1 and protein,index,Protein Tilt,0,26,0.1535,0.6547
+GLP-1 and protein,index,Protein Tilt,1,26,0.3634,0.2809
+GLP-1 and protein,index,Protein Tilt,2,25,0.5493,0.0665
+GLP-1 and protein,index,Protein Tilt,3,24,0.5485,0.055
+GLP-1 and protein,index,Protein Tilt,4,23,0.391,0.2149
+GLP-1 and protein,Medicaid only,Protein Creep,0,26,0.1569,0.7016
+GLP-1 and protein,Medicaid only,Protein Creep,1,26,0.3349,0.3043
+GLP-1 and protein,Medicaid only,Protein Creep,2,25,0.4244,0.1839
+GLP-1 and protein,Medicaid only,Protein Creep,3,24,0.5514,0.0855
+GLP-1 and protein,Medicaid only,Protein Creep,4,23,0.5288,0.1034
+GLP-1 and protein,Medicaid only,everyday foods against treats,0,26,0.2519,0.5057
+GLP-1 and protein,Medicaid only,everyday foods against treats,1,26,0.3869,0.1039
+GLP-1 and protein,Medicaid only,everyday foods against treats,2,25,0.3295,0.1904
+GLP-1 and protein,Medicaid only,everyday foods against treats,3,24,0.358,0.1514
+GLP-1 and protein,Medicaid only,everyday foods against treats,4,23,0.3685,0.1469
+GLP-1 and protein,Medicaid only,everyday foods alone,0,26,0.1652,0.6917
+GLP-1 and protein,Medicaid only,everyday foods alone,1,26,0.289,0.2469
+GLP-1 and protein,Medicaid only,everyday foods alone,2,25,0.2362,0.3553
+GLP-1 and protein,Medicaid only,everyday foods alone,3,24,0.2944,0.2634
+GLP-1 and protein,Medicaid only,everyday foods alone,4,23,0.3105,0.2439
+GLP-1 and protein,Medicaid only,Protein Tilt,0,26,0.2028,0.5432
+GLP-1 and protein,Medicaid only,Protein Tilt,1,26,0.3845,0.2229
+GLP-1 and protein,Medicaid only,Protein Tilt,2,25,0.4751,0.1069
+GLP-1 and protein,Medicaid only,Protein Tilt,3,24,0.3096,0.2829
+GLP-1 and protein,Medicaid only,Protein Tilt,4,23,0.0542,0.8656
+GLP-1 and protein,searches only,Protein Creep,0,31,0.2486,0.4793
+GLP-1 and protein,searches only,Protein Creep,1,30,0.2366,0.5257
+GLP-1 and protein,searches only,Protein Creep,2,29,0.2407,0.4908
+GLP-1 and protein,searches only,Protein Creep,3,28,0.2926,0.4208
+GLP-1 and protein,searches only,Protein Creep,4,27,0.3061,0.3888
+GLP-1 and protein,searches only,everyday foods against treats,0,31,0.3372,0.2334
+GLP-1 and protein,searches only,everyday foods against treats,1,30,0.3001,0.2894
+GLP-1 and protein,searches only,everyday foods against treats,2,29,0.1812,0.5152
+GLP-1 and protein,searches only,everyday foods against treats,3,28,0.1452,0.5827
+GLP-1 and protein,searches only,everyday foods against treats,4,27,0.0683,0.8031
+GLP-1 and protein,searches only,everyday foods alone,0,31,0.2694,0.3443
+GLP-1 and protein,searches only,everyday foods alone,1,30,0.1965,0.4693
+GLP-1 and protein,searches only,everyday foods alone,2,29,0.0582,0.8246
+GLP-1 and protein,searches only,everyday foods alone,3,28,0.0219,0.94
+GLP-1 and protein,searches only,everyday foods alone,4,27,-0.0442,0.8751
+GLP-1 and protein,searches only,Protein Tilt,0,31,0.1557,0.6127
+GLP-1 and protein,searches only,Protein Tilt,1,30,0.3501,0.2559
+GLP-1 and protein,searches only,Protein Tilt,2,29,0.5281,0.0685
+GLP-1 and protein,searches only,Protein Tilt,3,28,0.5857,0.045
+GLP-1 and protein,searches only,Protein Tilt,4,27,0.5028,0.1094
+protein and whey,Protein Creep,score,0,21,0.2252,0.5042
+protein and whey,Protein Creep,score,1,21,0.1884,0.5907
+protein and whey,Protein Creep,score,2,21,0.1377,0.7531
+protein and whey,Protein Creep,score,3,21,0.1296,0.7536
+protein and whey,Protein Creep,score,4,21,0.2267,0.5702
+protein and whey,Protein Creep,price premium,0,21,-0.3455,0.2674
+protein and whey,Protein Creep,price premium,1,21,-0.2174,0.5147
+protein and whey,Protein Creep,price premium,2,21,-0.135,0.7426
+protein and whey,Protein Creep,price premium,3,21,-0.2367,0.5412
+protein and whey,Protein Creep,price premium,4,21,-0.3895,0.2914
+protein and whey,Protein Creep,thin stocks,0,21,0.3524,0.2984
+protein and whey,Protein Creep,thin stocks,1,21,0.2415,0.5022
+protein and whey,Protein Creep,thin stocks,2,21,0.1451,0.7871
+protein and whey,Protein Creep,thin stocks,3,21,0.1716,0.7071
+protein and whey,Protein Creep,thin stocks,4,21,0.2409,0.5922
+protein and whey,Protein Creep,full plants,0,21,0.2124,0.5322
+protein and whey,Protein Creep,full plants,1,21,0.1793,0.6042
+protein and whey,Protein Creep,full plants,2,21,0.1458,0.7381
+protein and whey,Protein Creep,full plants,3,21,0.1758,0.6747
+protein and whey,Protein Creep,full plants,4,21,0.3225,0.4188
+protein and whey,everyday foods against treats,score,0,21,-0.1837,0.4328
+protein and whey,everyday foods against treats,score,1,21,-0.1024,0.6757
+protein and whey,everyday foods against treats,score,2,21,-0.0245,0.9585
+protein and whey,everyday foods against treats,score,3,21,0.177,0.6377
+protein and whey,everyday foods against treats,score,4,21,0.4606,0.2099
+protein and whey,everyday foods against treats,price premium,0,21,-0.1423,0.5517
+protein and whey,everyday foods against treats,price premium,1,21,0.098,0.7086
+protein and whey,everyday foods against treats,price premium,2,21,0.0981,0.8021
+protein and whey,everyday foods against treats,price premium,3,21,-0.4608,0.1859
+protein and whey,everyday foods against treats,price premium,4,21,-0.5968,0.069
+protein and whey,everyday foods against treats,thin stocks,0,21,-0.028,0.9095
+protein and whey,everyday foods against treats,thin stocks,1,21,-0.1201,0.6447
+protein and whey,everyday foods against treats,thin stocks,2,21,-0.1088,0.8086
+protein and whey,everyday foods against treats,thin stocks,3,21,0.2114,0.6262
+protein and whey,everyday foods against treats,thin stocks,4,21,0.4198,0.3078
+protein and whey,everyday foods against treats,full plants,0,21,-0.1602,0.5117
+protein and whey,everyday foods against treats,full plants,1,21,-0.1026,0.6797
+protein and whey,everyday foods against treats,full plants,2,21,0.0067,0.988
+protein and whey,everyday foods against treats,full plants,3,21,0.3122,0.4123
+protein and whey,everyday foods against treats,full plants,4,21,0.5999,0.07
+protein and whey,everyday foods alone,score,0,21,-0.1765,0.5042
+protein and whey,everyday foods alone,score,1,21,-0.0913,0.7331
+protein and whey,everyday foods alone,score,2,21,0.0028,0.9945
+protein and whey,everyday foods alone,score,3,21,0.2242,0.5477
+protein and whey,everyday foods alone,score,4,21,0.4864,0.1619
+protein and whey,everyday foods alone,price premium,0,21,-0.1565,0.5452
+protein and whey,everyday foods alone,price premium,1,21,0.0679,0.7946
+protein and whey,everyday foods alone,price premium,2,21,0.1133,0.7891
+protein and whey,everyday foods alone,price premium,3,21,-0.3594,0.2969
+protein and whey,everyday foods alone,price premium,4,21,-0.439,0.1929
+protein and whey,everyday foods alone,thin stocks,0,21,-0.0249,0.9135
+protein and whey,everyday foods alone,thin stocks,1,21,-0.1192,0.6752
+protein and whey,everyday foods alone,thin stocks,2,21,-0.1202,0.8226
+protein and whey,everyday foods alone,thin stocks,3,21,0.1714,0.6722
+protein and whey,everyday foods alone,thin stocks,4,21,0.3631,0.3343
+protein and whey,everyday foods alone,full plants,0,21,-0.1483,0.5572
+protein and whey,everyday foods alone,full plants,1,21,-0.0736,0.7816
+protein and whey,everyday foods alone,full plants,2,21,0.0444,0.9185
+protein and whey,everyday foods alone,full plants,3,21,0.3579,0.3258
+protein and whey,everyday foods alone,full plants,4,21,0.6011,0.054
+protein and whey,Protein Tilt,score,0,20,0.838,0.0005
+protein and whey,Protein Tilt,score,1,20,0.7517,0.0075
+protein and whey,Protein Tilt,score,2,20,0.2987,0.3568
+protein and whey,Protein Tilt,score,3,20,-0.2639,0.4278
+protein and whey,Protein Tilt,score,4,20,-0.5172,0.07
+protein and whey,Protein Tilt,price premium,0,20,-0.5319,0.0735
+protein and whey,Protein Tilt,price premium,1,20,-0.358,0.2649
+protein and whey,Protein Tilt,price premium,2,20,0.0382,0.8976
+protein and whey,Protein Tilt,price premium,3,20,0.1999,0.5327
+protein and whey,Protein Tilt,price premium,4,20,0.1646,0.6222
+protein and whey,Protein Tilt,thin stocks,0,20,0.723,0.015
+protein and whey,Protein Tilt,thin stocks,1,20,0.7609,0.0095
+protein and whey,Protein Tilt,thin stocks,2,20,0.4516,0.1809
+protein and whey,Protein Tilt,thin stocks,3,20,-0.052,0.8731
+protein and whey,Protein Tilt,thin stocks,4,20,-0.2953,0.3598
+protein and whey,Protein Tilt,full plants,0,20,0.852,0.0005
+protein and whey,Protein Tilt,full plants,1,20,0.6276,0.042
+protein and whey,Protein Tilt,full plants,2,20,0.0459,0.8991
+protein and whey,Protein Tilt,full plants,3,20,-0.4137,0.1949
+protein and whey,Protein Tilt,full plants,4,20,-0.5421,0.0705
+GLP-1 and whey,index,score,0,19,-0.2092,0.6162
+GLP-1 and whey,index,score,1,20,0.2568,0.5167
+GLP-1 and whey,index,score,2,20,0.6375,0.064
+GLP-1 and whey,index,score,3,20,0.7644,0.014
+GLP-1 and whey,index,score,4,20,0.6514,0.061
+GLP-1 and whey,index,price premium,0,19,-0.0727,0.8611
+GLP-1 and whey,index,price premium,1,20,-0.4085,0.2464
+GLP-1 and whey,index,price premium,2,20,-0.5607,0.096
+GLP-1 and whey,index,price premium,3,20,-0.523,0.1219
+GLP-1 and whey,index,price premium,4,20,-0.435,0.2124
+GLP-1 and whey,index,thin stocks,0,19,-0.2832,0.5057
+GLP-1 and whey,index,thin stocks,1,20,0.1521,0.7391
+GLP-1 and whey,index,thin stocks,2,20,0.5596,0.1519
+GLP-1 and whey,index,thin stocks,3,20,0.8006,0.009
+GLP-1 and whey,index,thin stocks,4,20,0.7937,0.0145
+GLP-1 and whey,index,full plants,0,19,-0.0434,0.9105
+GLP-1 and whey,index,full plants,1,20,0.4316,0.2554
+GLP-1 and whey,index,full plants,2,20,0.7072,0.027
+GLP-1 and whey,index,full plants,3,20,0.6928,0.0325
+GLP-1 and whey,index,full plants,4,20,0.5083,0.1724
+GLP-1 and whey,Medicaid only,score,0,19,-0.5002,0.1534
+GLP-1 and whey,Medicaid only,score,1,20,0.0408,0.9025
+GLP-1 and whey,Medicaid only,score,2,20,0.4843,0.1594
+GLP-1 and whey,Medicaid only,score,3,20,0.5642,0.1044
+GLP-1 and whey,Medicaid only,score,4,20,0.4208,0.2494
+GLP-1 and whey,Medicaid only,price premium,0,19,0.0582,0.8666
+GLP-1 and whey,Medicaid only,price premium,1,20,-0.162,0.6567
+GLP-1 and whey,Medicaid only,price premium,2,20,-0.1935,0.5932
+GLP-1 and whey,Medicaid only,price premium,3,20,-0.2098,0.5422
+GLP-1 and whey,Medicaid only,price premium,4,20,-0.2766,0.4363
+GLP-1 and whey,Medicaid only,thin stocks,0,19,-0.5958,0.0945
+GLP-1 and whey,Medicaid only,thin stocks,1,20,-0.1372,0.7331
+GLP-1 and whey,Medicaid only,thin stocks,2,20,0.283,0.4598
+GLP-1 and whey,Medicaid only,thin stocks,3,20,0.5128,0.1474
+GLP-1 and whey,Medicaid only,thin stocks,4,20,0.5076,0.1704
+GLP-1 and whey,Medicaid only,full plants,0,19,-0.2749,0.4553
+GLP-1 and whey,Medicaid only,full plants,1,20,0.2337,0.5367
+GLP-1 and whey,Medicaid only,full plants,2,20,0.5193,0.1219
+GLP-1 and whey,Medicaid only,full plants,3,20,0.4687,0.1629
+GLP-1 and whey,Medicaid only,full plants,4,20,0.3282,0.3998
+GLP-1 and whey,searches only,score,0,20,-0.0874,0.8256
+GLP-1 and whey,searches only,score,1,20,0.2869,0.4668
+GLP-1 and whey,searches only,score,2,20,0.6001,0.091
+GLP-1 and whey,searches only,score,3,20,0.7302,0.023
+GLP-1 and whey,searches only,score,4,20,0.6471,0.0715
+GLP-1 and whey,searches only,price premium,0,20,-0.123,0.7566
+GLP-1 and whey,searches only,price premium,1,20,-0.4262,0.2314
+GLP-1 and whey,searches only,price premium,2,20,-0.5997,0.071
+GLP-1 and whey,searches only,price premium,3,20,-0.5559,0.1029
+GLP-1 and whey,searches only,price premium,4,20,-0.4335,0.2289
+GLP-1 and whey,searches only,thin stocks,0,20,-0.1228,0.7796
+GLP-1 and whey,searches only,thin stocks,1,20,0.2202,0.6392
+GLP-1 and whey,searches only,thin stocks,2,20,0.5707,0.1439
+GLP-1 and whey,searches only,thin stocks,3,20,0.7897,0.0165
+GLP-1 and whey,searches only,thin stocks,4,20,0.7901,0.0165
+GLP-1 and whey,searches only,full plants,0,20,0.0298,0.945
+GLP-1 and whey,searches only,full plants,1,20,0.4308,0.2674
+GLP-1 and whey,searches only,full plants,2,20,0.6714,0.0465
+GLP-1 and whey,searches only,full plants,3,20,0.6754,0.052
+GLP-1 and whey,searches only,full plants,4,20,0.505,0.1874

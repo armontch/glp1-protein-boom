@@ -1,0 +1,14 @@
+what,value
+"KFF: insured users only, 19% of 171 to 27% of 227, chance of luck",0.153
+"KFF: least favorable, 26% of 189 to 35% of 254, chance of luck",0.121
+"KFF: most favorable, 17% of 189 to 35% of 254, chance of luck",0.001
+"Companies: self-pay sales a year, low, $B",9.622
+"Companies: self-pay sales a year, high (all pills counted), $B",14.789
+"Companies: average price per monthly fill, $",326.718
+"Companies: self-pay fills a month, millions",3.449
+"Added by 9% more paying in full, BCG 16M, $B a year at $325",5.616
+"Added by 18% more paying in full, BCG 16M, $B a year at $325",11.232
+"All self-pay at 35%, BCG 16M, $B a year at $325",21.84
+"Added by 9% more paying in full, Ours 35M, $B a year at $325",12.285
+"Added by 18% more paying in full, Ours 35M, $B a year at $325",24.57
+"All self-pay at 35%, Ours 35M, $B a year at $325",47.775

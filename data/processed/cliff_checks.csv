@@ -1,0 +1,14 @@
+test,check,states,cut_states,cut_mean,other_mean,gap,p,smallest_detectable
+groceries,without CA,47,3,-2.5852,-2.3255,-0.2597,0.9142,5.469
+groceries,without NH,47,3,-3.0111,-2.3255,-0.6856,0.7729,5.3872
+groceries,without PA,47,3,-3.1333,-2.3255,-0.8078,0.7376,5.4159
+groceries,without SC,47,3,-1.8704,-2.3255,0.4551,0.8539,5.3496
+groceries,general merchandise (should not react),48,4,5.0917,3.054,2.0376,0.6065,7.5566
+groceries,building supplies (should not react),49,4,5.8361,7.083,-1.2469,0.5936,4.488
+groceries,one year earlier (nothing changed),48,4,2.7389,2.8275,-0.0886,0.972,5.21
+online,without CA,49,3,-1.1708,-1.1322,-0.0385,0.754,0.4136
+online,without NH,49,3,-1.1079,-1.1322,0.0243,0.8437,0.4123
+online,without PA,49,3,-1.0686,-1.1322,0.0636,0.6297,0.4092
+online,without SC,49,3,-0.9572,-1.1322,0.175,0.2246,0.4101
+online,"brand names (ozempic, wegovy, zepbound)",50,4,-0.2752,-0.225,-0.0502,0.3608,0.1784
+online,without Wyoming and Kansas (added afterwards),48,4,-1.0761,-1.184,0.1079,0.2567,0.1844

@@ -1,0 +1,88 @@
+a,b,states,r,r_rank,weakest_dropping_one,p,q,lead
+Protein searches 2025,Treat searches 2025,51,0.5252,0.4896,0.4817,0.0001,0.0043,True
+Whey searches 2024,Obesity 2025,48,-0.6917,-0.7095,-0.6677,0.0001,0.0043,True
+GLP-1 searches 2025,Peptide searches 2024,51,-0.5167,-0.5187,-0.4728,0.0004,0.0116,True
+Obesity 2025,Drinking 2025,48,-0.455,-0.4611,-0.3698,0.0012,0.0261,True
+Treat searches 2025,Change in protein searches since 2018-19,51,0.3997,0.3573,0.3429,0.0041,0.0713,False
+GLP-1 searches 2025,Growth in Medicaid GLP-1 use 2022-25,51,0.329,0.395,0.3009,0.0185,0.2682,False
+GLP-1 searches 2025,Change in treat searches since 2018-19,51,0.2969,0.2783,0.2268,0.0339,0.3686,False
+Peptide searches 2024,Drinking 2025,48,-0.3079,-0.2958,-0.2481,0.0339,0.3686,False
+Whey searches 2024,Drinking 2025,48,0.2807,0.2946,0.2303,0.0532,0.5142,False
+GLP-1 searches 2025,Obesity 2025,48,0.2615,0.2237,0.2031,0.0713,0.5367,False
+Obesity 2025,Change in protein searches since 2018-19,48,-0.2634,-0.4071,-0.2252,0.0718,0.5367,False
+Peptide searches 2024,Whey searches 2024,51,0.2499,0.2441,0.2132,0.0769,0.5367,False
+Peptide searches 2024,Change in drinking since 2021-22,48,-0.2535,-0.2384,-0.2049,0.0802,0.5367,False
+GLP-1 searches 2025,Change in drinking since 2021-22,48,0.2277,0.247,0.1617,0.1183,0.6474,False
+Treat searches 2025,Drinking 2025,48,-0.2267,-0.0148,-0.0574,0.125,0.6474,False
+Change in drinking since 2021-22,Health store sales growth 2025,43,0.2358,0.2617,0.147,0.1321,0.6474,False
+Protein searches 2025,Drinking 2025,48,0.2221,0.4814,0.1741,0.134,0.6474,False
+GLP-1 searches 2025,Treat searches 2025,51,0.2123,0.2588,0.1594,0.139,0.6474,False
+Protein searches 2025,Health store sales growth 2025,46,-0.2199,-0.1709,-0.1198,0.1414,0.6474,False
+Peptide searches 2024,Growth in Medicaid GLP-1 use 2022-25,51,-0.1994,-0.305,-0.1654,0.1606,0.6577,False
+GLP-1 searches 2025,Whey searches 2024,51,-0.1967,-0.2796,-0.1486,0.1675,0.6577,False
+Whey searches 2024,Change in drinking since 2021-22,48,-0.1968,-0.1885,-0.1308,0.1677,0.6577,False
+Drinking 2025,Change in treat searches since 2018-19,48,-0.1978,-0.1913,-0.0988,0.1739,0.6577,False
+Change in obesity since 2021-22,Growth in Medicaid GLP-1 use 2022-25,48,-0.1867,0.0137,0.0082,0.2013,0.7159,False
+Protein searches 2025,Growth in Medicaid GLP-1 use 2022-25,51,0.1776,0.243,0.1471,0.2138,0.7159,False
+Obesity 2025,Change in treat searches since 2018-19,48,0.1799,0.1638,0.0803,0.2189,0.7159,False
+Protein searches 2025,Obesity 2025,48,-0.1746,-0.2482,-0.1318,0.2317,0.7159,False
+Whey searches 2024,Change in obesity since 2021-22,48,-0.1711,-0.2146,-0.0826,0.2406,0.7159,False
+Change in drinking since 2021-22,Growth in Medicaid GLP-1 use 2022-25,48,-0.1709,-0.0667,-0.0479,0.2456,0.7159,False
+Change in obesity since 2021-22,Change in treat searches since 2018-19,48,-0.1685,-0.0902,-0.0793,0.2469,0.7159,False
+Change in treat searches since 2018-19,Growth in Medicaid GLP-1 use 2022-25,51,0.156,0.1527,0.103,0.2722,0.7625,False
+Drinking 2025,Change in obesity since 2021-22,48,0.1601,0.0909,0.0894,0.2805,0.7625,False
+Treat searches 2025,Growth in Medicaid GLP-1 use 2022-25,51,0.1483,0.2443,0.1122,0.3056,0.7772,False
+Treat searches 2025,Health store sales growth 2025,46,-0.1516,-0.1741,-0.1049,0.3057,0.7772,False
+Change in obesity since 2021-22,Health store sales growth 2025,43,0.1582,0.0754,0.0508,0.3127,0.7772,False
+Change in protein searches since 2018-19,Growth in Medicaid GLP-1 use 2022-25,51,0.1388,0.1516,0.0988,0.3291,0.791,False
+Protein searches 2025,Change in obesity since 2021-22,48,0.138,0.144,0.0737,0.3468,0.791,False
+Protein searches 2025,Whey searches 2024,51,0.1337,0.1202,0.0844,0.3495,0.791,False
+Change in protein searches since 2018-19,Change in treat searches since 2018-19,51,0.1308,0.0512,0.0659,0.3546,0.791,False
+Change in obesity since 2021-22,Change in protein searches since 2018-19,48,0.1296,0.0802,0.0726,0.3774,0.8208,False
+Treat searches 2025,Obesity 2025,48,0.1223,-0.0009,-0.0679,0.4076,0.8648,False
+Peptide searches 2024,Health store sales growth 2025,46,-0.1182,-0.1479,-0.0706,0.4274,0.8852,False
+Peptide searches 2024,Obesity 2025,48,-0.1093,-0.1211,-0.0371,0.4552,0.9161,False
+Whey searches 2024,Growth in Medicaid GLP-1 use 2022-25,51,-0.104,-0.1636,-0.0588,0.4665,0.9161,False
+Protein searches 2025,Peptide searches 2024,51,-0.1026,-0.1982,-0.0538,0.4739,0.9161,False
+Peptide searches 2024,Change in obesity since 2021-22,48,-0.1012,-0.1046,-0.0672,0.4904,0.9263,False
+Protein searches 2025,Food store sales growth 2025,49,0.0965,0.0119,0.0342,0.512,0.9263,False
+Change in obesity since 2021-22,Change in drinking since 2021-22,48,0.0987,0.135,0.0539,0.5136,0.9263,False
+Growth in Medicaid GLP-1 use 2022-25,Health store sales growth 2025,46,-0.0937,0.0027,0.0137,0.5397,0.9263,False
+Change in drinking since 2021-22,Food store sales growth 2025,46,0.0913,-0.0459,0.0089,0.5465,0.9263,False
+Peptide searches 2024,Food store sales growth 2025,49,0.0845,0.2244,0.0257,0.5601,0.9263,False
+GLP-1 searches 2025,Health store sales growth 2025,46,0.0837,0.1775,0.0117,0.5786,0.9263,False
+Whey searches 2024,Health store sales growth 2025,46,-0.0829,-0.0646,-0.0176,0.5821,0.9263,False
+Treat searches 2025,Change in obesity since 2021-22,48,-0.0766,-0.1093,-0.0129,0.6018,0.9263,False
+Protein searches 2025,Change in treat searches since 2018-19,51,0.0743,0.0615,0.0067,0.6086,0.9263,False
+Change in drinking since 2021-22,Change in treat searches since 2018-19,48,-0.0761,-0.0511,-0.0069,0.6128,0.9263,False
+Drinking 2025,Change in protein searches since 2018-19,48,0.0765,0.1984,0.0139,0.6179,0.9263,False
+GLP-1 searches 2025,Change in obesity since 2021-22,48,-0.0696,0.0257,0.0015,0.635,0.9263,False
+Whey searches 2024,Change in treat searches since 2018-19,51,-0.0664,-0.1549,-0.0272,0.6404,0.9263,False
+Growth in Medicaid GLP-1 use 2022-25,Food store sales growth 2025,49,0.0634,0.0942,0.0076,0.6631,0.9263,False
+GLP-1 searches 2025,Food store sales growth 2025,49,0.0627,-0.1025,0.0156,0.6771,0.9263,False
+Drinking 2025,Food store sales growth 2025,46,0.0604,0.0789,-0.0059,0.6818,0.9263,False
+Drinking 2025,Growth in Medicaid GLP-1 use 2022-25,48,-0.0572,0.0637,-0.0063,0.695,0.9263,False
+GLP-1 searches 2025,Drinking 2025,48,-0.0585,-0.0074,-0.0029,0.696,0.9263,False
+Obesity 2025,Growth in Medicaid GLP-1 use 2022-25,48,0.056,0.1603,0.0196,0.7087,0.9263,False
+Protein searches 2025,Change in drinking since 2021-22,48,-0.0542,0.006,-0.0008,0.7224,0.9263,False
+Drinking 2025,Health store sales growth 2025,43,-0.0552,0.0026,-0.0151,0.724,0.9263,False
+Obesity 2025,Health store sales growth 2025,43,-0.0527,-0.0547,-0.014,0.7337,0.9263,False
+Food store sales growth 2025,Health store sales growth 2025,45,-0.0522,-0.0632,0.0019,0.7346,0.9263,False
+Change in treat searches since 2018-19,Health store sales growth 2025,46,-0.049,-0.1145,-0.0173,0.7467,0.9281,False
+Treat searches 2025,Change in drinking since 2021-22,48,-0.0445,0.0421,-0.0241,0.762,0.9337,False
+Treat searches 2025,Peptide searches 2024,51,-0.0374,-0.1727,-0.0071,0.7931,0.9545,False
+Change in treat searches since 2018-19,Food store sales growth 2025,49,-0.0373,-0.0179,-0.007,0.8009,0.9545,False
+Whey searches 2024,Change in protein searches since 2018-19,51,0.0304,0.0774,-0.0009,0.8327,0.979,False
+GLP-1 searches 2025,Change in protein searches since 2018-19,51,0.0219,0.0983,0.0002,0.8722,0.99,False
+Treat searches 2025,Whey searches 2024,51,0.019,0.0086,-0.0013,0.8916,0.99,False
+Peptide searches 2024,Change in protein searches since 2018-19,51,0.0179,-0.0566,0.0011,0.903,0.99,False
+GLP-1 searches 2025,Protein searches 2025,51,-0.0177,0.0537,-0.0022,0.9032,0.99,False
+Obesity 2025,Food store sales growth 2025,46,0.0164,-0.1388,-0.0018,0.9178,0.99,False
+Change in obesity since 2021-22,Food store sales growth 2025,46,0.0141,-0.0332,-0.0008,0.925,0.99,False
+Change in drinking since 2021-22,Change in protein searches since 2018-19,48,-0.0132,-0.0186,0.0006,0.9327,0.99,False
+Obesity 2025,Change in drinking since 2021-22,48,-0.0125,0.0148,0.0038,0.9339,0.99,False
+Whey searches 2024,Food store sales growth 2025,49,-0.0082,0.0626,-0.0005,0.9586,0.99,False
+Treat searches 2025,Food store sales growth 2025,49,-0.0064,-0.1669,-0.001,0.9616,0.99,False
+Change in protein searches since 2018-19,Food store sales growth 2025,49,-0.0059,0.031,0.0003,0.9672,0.99,False
+Change in protein searches since 2018-19,Health store sales growth 2025,46,-0.0032,0.047,-0.0,0.983,0.9903,False
+Peptide searches 2024,Change in treat searches since 2018-19,51,0.0018,-0.0143,-0.0005,0.9903,0.9903,False

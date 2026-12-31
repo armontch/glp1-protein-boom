@@ -1,0 +1,4 @@
+name,key,n,value,p,p_corrected,passed
+Is the Protein Tilt really above zero?,tilt,42,5.7422,0.089,0.178,False
+Protein Tilt against the Search Tilt,search,31,0.2539,0.353,0.353,False
+GLP-1 makers against the Stock Tilt,stock,1396,0.0632,0.0218,0.0654,False

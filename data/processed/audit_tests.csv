@@ -1,0 +1,5 @@
+test,what,n,r,p,p_corrected,p_all_36,passed
+P,"Whey searches and obesity by state, allowing for income and age",48,-0.3584,0.0126,0.0506,0.4554,False
+Q,"Coverage cutoff and whey searches, gap in log change",50,-0.0502,0.6207,1.0,1.0,False
+R,"Peptide and whey searches, yearly growth by month, 2019 to 2022",48,0.2899,0.1329,0.3987,1.0,False
+S,"GLP-1 Index and classic treat searches, yearly growth by quarter",24,-0.0863,0.8414,1.0,1.0,False

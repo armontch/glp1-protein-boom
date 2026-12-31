@@ -1,0 +1,9 @@
+period,start,months,pn_revenue_usd_m,pn_ebitda_usd_m,source,pn_margin_pct
+FY22,2022-01,12,1712.5,216.0,pro-forma-financial-tables-FY23-FY22-HY23.pdf,12.6
+H1 23,2023-01,6,888.9,120.2,pro-forma-financial-tables-FY23-FY22-HY23.pdf,13.5
+H2 23,2023-07,6,906.7,162.1,pro-forma-financial-tables-FY23-FY22-HY23.pdf (FY-H1),17.9
+H1 24,2024-01,6,882.1,156.4,2025-half-year-results.pdf,17.7
+H2 24,2024-07,6,924.6,149.0,Glanbia-Full-Year-25-Results.pdf; 2025-half-year-results.pdf (FY-H1),16.1
+H1 25,2025-01,6,850.0,108.2,2025-half-year-results.pdf,12.7
+H2 25,2025-07,6,951.1,125.6,Glanbia-Full-Year-25-Results.pdf; 2025-half-year-results.pdf (FY-H1),13.2
+H1 26,2026-01,6,917.2,115.2,Glanbia-HY26-Results.pdf,12.6

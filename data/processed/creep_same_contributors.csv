@@ -1,0 +1,4 @@
+check,contributors,n_early,n_late,share_early,share_late,times,low,high,contributors_up
+"Same contributors, 50+ foods in both periods",7,25079,49514,0.89,0.33,0.9,0.65,1.55,4
+"Same contributors, 100+ foods in both periods",7,25079,49514,0.89,0.33,0.9,0.65,1.53,4
+"Same contributors, 300+ foods in both periods",6,24954,48039,0.89,0.31,0.89,0.63,1.53,3

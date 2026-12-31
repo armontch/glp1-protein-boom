@@ -1,0 +1,9 @@
+pandas
+requests
+matplotlib
+openpyxl
+xlrd
+beautifulsoup4
+pdfplumber
+markdown
+scipy

@@ -1,0 +1,8 @@
+name,key,expected,n,r,p,p_corrected,passed
+Protein Tilt,tilt,1,26,0.1534,0.6452,1.0,False
+Yogurt-type dairy price minus ice cream price,price_tilt,1,26,0.1902,0.585,1.0,False
+EU high-protein whey price,eu_whey_price,1,26,-0.4955,0.1711,0.8554,False
+Chicken price minus all groceries,rel_chicken,1,26,-0.5978,0.0658,0.4606,False
+Beef price minus all groceries,rel_beef,1,26,-0.4614,0.2037,0.8554,False
+"Beer, wine and spirits volume",alcohol,-1,26,-0.5304,0.0877,0.5261,False
+Protein searches by state,states,1,51,-0.177,0.2183,0.8554,False

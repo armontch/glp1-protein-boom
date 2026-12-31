@@ -1,0 +1,5 @@
+name,key,expected,n,r,p,p_corrected,passed
+Medicaid prescriptions against Google searches,index,1,26,0.5718,0.0909,0.3636,False
+States: GLP-1 searches against change in obesity,obese,-1,47,-0.0706,0.6361,0.6361,False
+States: GLP-1 searches against change in drinking,drink,-1,47,0.222,0.138,0.414,False
+Protein Tilt: a real jump at any date,shift,1,42,9.6483,0.2196,0.4392,False

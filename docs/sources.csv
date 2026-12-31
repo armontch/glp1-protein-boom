@@ -1,0 +1,41 @@
+group,figure,source,link,how,status
+GLP-1 use,"Prescriptions paid by Medicaid, by state and quarter",Medicaid State Drug Utilization Data,https://data.medicaid.gov/,Downloaded,Rebuilt
+GLP-1 use,"2024: 26.5% of adults with diabetes on an injectable, 6.9 million people",CDC Data Brief 537,https://www.cdc.gov/nchs/products/databriefs/db537.htm,Read on the page,Checked
+GLP-1 use,"Summer 2025: 9.8% of adults used one in the past year; 47.4% of those with diabetes, 5.7% of others","CDC, MMWR, November 2026",https://www.cdc.gov/mmwr/volumes/75/wr/mm7544a1.htm,Read on the page,Checked
+GLP-1 use,"Using one for weight loss: 3% (2024), 8% (2025), 11% (2026). Ever used: 6%, 12%, 15%","Gallup, revised September 2026",https://news.gallup.com/poll/712157/glp-usage-reaches-new-high,Read on the page,Checked
+GLP-1 use,Using one for any reason: 6% (May 2024),"KFF poll, May 2024",https://www.kff.org/health-costs/poll-1-in-8-adults-say-theyve-taken-a-glp-1-drug-including-4-in-10-of-those-with-diabetes-and-1-in-4-of-those-with-heart-disease/,Read in the full results PDF,Checked
+GLP-1 use,"Using one: 12% (Nov 2025). Online provider 17%, from 11%. Insured users paying in full 27%, from 19%","KFF poll, November 2025",https://www.kff.org/public-opinion/kff-health-tracking-poll-prescription-drug-costs-views-on-trump-administration-actions-and-glp-1-use/,Read in the full results PDF,Checked
+GLP-1 use,Using one: 12% (Mar 2026). All users paying in full 35%,"KFF poll, March 2026",https://files.kff.org/attachment/topline-kff-health-tracking-poll-march-2026.pdf,Read in the full results PDF,Checked
+GLP-1 use,16 million active users; spending changes; 47% buy more protein supplements (184 people),"BCG, August 2026",https://web-assets.bcg.com/f2/fc/d4cd79f94b39909b4a61ebd75657/glp-1s-are-transforming-consumer-behavior-slideshow-aug-2026-edit.pdf,Read in the PDF,Checked
+GLP-1 use,"Groceries -5.3%, snacks -10%, fast food -8%; a third of users stopped","Cornell University, December 2025",https://www.news.cornell.edu/stories/2025/12/ozempic-changing-foods-americans-buy,Read on the page,Checked
+GLP-1 use,US diabetes market for GLP-1s grew 12% by volume,"IQVIA, in Novo Nordisk's Q2 2026 report",https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm,Read on the page,Checked
+GLP-1 use,Adults and age mix by state,"US Census Bureau, 2024",https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/,Downloaded,Rebuilt
+Protein and whey,"Output of cheese, yogurt, cottage cheese, ice cream and whey; whey stocks",USDA NASS Dairy Products,https://usda.library.cornell.edu/concern/publications/m326m1757,Downloaded,Rebuilt
+Protein and whey,"US spot prices for WPC80 and isolate, and USDA's comments","USDA Dairy Market News, weekly",https://www.ams.usda.gov/market-news/dairy,46 reports from 2026 downloaded,Rebuilt; words turned into numbers
+Protein and whey,EU export price of high-protein whey (HS 350220),Eurostat Comext,https://ec.europa.eu/eurostat/web/main/data/database,Downloaded,Rebuilt
+Protein and whey,US whey exports,UN Comtrade,https://comtradeplus.un.org/,Downloaded,Rebuilt
+Protein and whey,"All search figures: protein foods, treats, peptides, whey, drug brands",Google Trends,https://trends.google.com/trends/,Read off the chart tables by hand,Rebuilt from our copy; Google changes slightly each day
+Protein and whey,"Why the 80% grade fell: orders cut, strong consumer demand","Dairy Processing, October 2026",https://www.dairyprocessing.com/articles/4510-shifts-in-whey-protein-purchasing-push-prices-down,Read on December 27; blocked our recheck,One trader's account
+Protein and whey,Milk protein replacing the 80% grade,"Agriland, quoting DCA, December 2026",https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/,Read on December 27; blocked our recheck,Checked once
+Protein and whey,"$15 billion of dairy projects, few for isolate","Mordor Intelligence, citing the International Dairy Foods Association",https://www.mordorintelligence.com/insights/blog/whey-protein-supply-2027,Read on the page,Checked
+Protein and whey,Optimum Nutrition lists isolate first,US National Institutes of Health label database,https://api.ods.od.nih.gov/dsld/s3/pdf/41064.pdf,Read on the label,Checked
+Protein and whey,Tub prices,"Internet Archive copies of Amazon; CostcoDrops, Slickdeals",https://web.archive.org/,Downloaded,"Checked; one flavor, a few dates"
+Protein and whey,"Glanbia volumes, prices and whey timing",Glanbia Q3 2026 call (transcript),https://stockanalysis.com/quote/ise/GL9/transcripts/729051-q3-2026-tu/,Read on the page,Checked
+Prices and economy,Food prices,US Bureau of Labor Statistics,https://www.bls.gov/cpi/,Downloaded,Rebuilt
+Prices and economy,"Pay, Fed rate, cocoa, sugar and corn","FRED, St. Louis Fed",https://fred.stlouisfed.org/,Downloaded,Rebuilt
+Prices and economy,Historically low cattle supplies,"USDA Livestock, Dairy and Poultry Outlook, October 2026",https://www.ers.usda.gov/media/29753/ldp-m-388.pdf,Read in the PDF,Checked
+Prices and economy,Fed raised rates to 4 to 4.25%,"Federal Reserve, December 9, 2026",https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm,Read on the page,Checked
+Payments and telehealth,The pharmacy collects the patient's share; the insurer's drug plan manager pays the rest,"PhRMA, Follow the Dollar, 2025",https://cdn.aglty.io/phrma/global/resources/import/pdfs/Report%20-%20Follow%20the%20Dollar%20-%20February%202025.pdf,"Read in the PDF, page 6",Checked; drug industry group
+Payments and telehealth,"Wegovy injections: 4.1 million in Q3 2026, about 35% self-pay. Pills: 3.6 million",Novo Nordisk Q3 2026 report,https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm,Read on the page,Checked
+Payments and telehealth,US Zepbound sales of $5.3 billion in Q3 2026,Eli Lilly Q3 2026 results,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,Read on the page,Checked
+Payments and telehealth,40 to 45% of Zepbound sales are self-pay,"Reuters, November 2026",https://www.timeslive.co.za/news/sci-tech/2026-11-06-lilly-to-sell-obesity-drugs-directly-on-hims-hers-site/,Read on the page,"Lilly's figure, through Reuters"
+Payments and telehealth,Self-pay prices by dose,NovoCare and LillyDirect,https://www.lilly.com/lillydirect/medicines/zepbound,Read on both price pages,Checked
+Payments and telehealth,Card fee of 2.9% plus 30 cents; telehealth on the restricted list,Stripe,https://stripe.com/pricing,Read on the page,Checked
+Payments and telehealth,"Revenue, margin and subscribers",Hims & Hers Q3 2026 results,https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx,Read on the page,Checked
+Payments and telehealth,84% drop in weight-loss prescriptions after Medicaid coverage ended,"JAMA study, in the university's release",https://www.eurekalert.org/news-releases/1151888,Read the release; the paper is paywalled,Checked in the release
+Payments and telehealth,Healthcare payment deals,"FT Partners, November 2026",https://ftpartners.com/eecwih1bhiad/4bqGAk2ZNlmwJ2kUGPLfwI/b41e0e0f60050859cb3713ee963c2ea6/FT_Partners_Healthcare_November_2026.pdf,Read in the PDF,The adviser's own account
+"States, stocks and alcohol",Adult obesity and drinking by state,CDC BRFSS,https://data.cdc.gov/resource/dttw-5yxu,Downloaded,Rebuilt
+"States, stocks and alcohol",Household income by state,"US Census Bureau SAIPE, 2024",https://www.census.gov/programs-surveys/saipe.html,Downloaded,Rebuilt
+"States, stocks and alcohol",Share prices,Yahoo Finance,https://finance.yahoo.com/,Downloaded,Rebuilt
+"States, stocks and alcohol","Beer, wine and spirits volumes",US Alcohol and Tobacco Tax and Trade Bureau,https://www.ttb.gov/statistics,Downloaded,Rebuilt; some 2025-26 months under review
+"States, stocks and alcohol",Alcohol and cannabis studies,PubMed abstracts,https://pubmed.ncbi.nlm.nih.gov/42070571/,Read each abstract,Checked

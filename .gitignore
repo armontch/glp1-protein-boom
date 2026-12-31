@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+site/
+*.pkl
+# Original downloads and company text stay on this computer; sources are listed in docs/sources.csv
+data/raw/
+data/processed/glanbia_text/
+data/processed/thg_text/
+# Daily share price tables and large product lists belong to their providers
+data/processed/universe_daily.csv
+data/processed/buyer_prices_daily.csv
+data/processed/products_classified.csv

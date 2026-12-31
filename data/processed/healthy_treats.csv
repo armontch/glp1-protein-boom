@@ -1,0 +1,5 @@
+searches,n,r,p,p_corrected,supported,change_2022_to_2025_pct
+healthy ice cream,36,0.4713,0.0538,0.1076,False,47.4286
+healthy soda,36,-0.3902,0.303,0.303,False,112.5245
+regular soda,36,0.7185,0.0054,,,32.98
+regular ice cream,36,0.6695,0.0016,,,8.9083

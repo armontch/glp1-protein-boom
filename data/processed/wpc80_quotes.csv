@@ -1,0 +1,38 @@
+date,low_usd_lb,high_usd_lb,source,note
+2023-01-27,2,2,USDA Dairy Market News,'nearing $2'
+2023-02-10,2,2.35,USDA Dairy Market News,'low $2 range'
+2023-05-05,1.8,2.2,USDA Dairy Market News,'near $2 plus or minus 20 cents'
+2023-07-01,2.5,2.5,"T.C. Jacoby estimate via Food Business News, repeated by Nutraceuticals World 2026-12-08",'mid-2023'; one broker estimate; original article not opened
+2025-10-01,5.8,5.8,Vesper blog 2026-04-15,instant grade; another Vesper post dates it Sept 2025
+2025-11-05,6.35,6.35,Vesper news 2025-11-05,"instant grade, EXW"
+2026-03-13,9,9,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-03-27,11,11,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-04-10,10,10,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-05-01,9.75,11,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-05-08,10.5,11.5,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-05-15,11.85,12.25,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-05-29,13,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-06-05,12.5,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-06-26,12.5,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-07-10,12.5,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-07-17,12.5,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-07-24,12,13.25,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-07-31,12,12.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-08-07,12.25,13.25,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-08-14,12,13,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-08-21,11.75,12.75,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-08-28,11.5,12.85,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-09-04,11.5,12.85,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-09-11,11.25,12.5,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-09-18,11,12.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-09-25,10.5,11.5,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-10-02,10.25,11.5,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-10-09,9.5,10.25,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-10-16,9,9.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-10-23,9,10.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-10-30,9,10,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-11-06,8,9.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-11-20,7,8.99,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-12-04,5.5,9.25,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-12-11,5.5,7.85,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"
+2026-12-18,5,7.5,USDA Dairy Market News,"regular grade where stated; words read as low=.25, mid=.50, high=.85, '$9s'=9.00-9.99"

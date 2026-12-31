@@ -1,0 +1,3 @@
+name,key,states,cut_states,cut_mean,other_mean,gap,p,smallest_detectable,p_corrected,passed
+Food store sales sped up in the four states?,groceries,48,4,-2.65,-2.3255,-0.3245,0.8749,4.749,1.0,False
+Searches for buying online rose more in the four states?,online,50,4,-1.0761,-1.1322,0.0561,0.6489,0.3371,1.0,False

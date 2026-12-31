@@ -1,0 +1,32 @@
+test,check,n,value,p
+tilt,without cottage,42,5.7063,0.0926
+tilt,without yogurt,42,6.5846,0.1268
+tilt,without hp_whey,42,4.9357,0.0803
+tilt,without ice_reg,42,6.7699,0.0545
+tilt,without ice_low,42,6.6261,0.0284
+tilt,without sherbet,42,3.8306,0.4086
+tilt,2016 to 2021 only,23,2.7063,0.5643
+tilt,butter and sour cream instead of protein foods,42,4.6021,0.0024
+tilt,protein foods against butter and sour cream,42,1.1401,0.6383
+search,without protein_powder,31,0.311,0.2882
+search,without high_protein,31,0.2352,0.4032
+search,without cottage_cheese,31,0.1212,0.6233
+search,without greek_yogurt,31,0.2962,0.2601
+search,without ice_cream,31,0.3055,0.2481
+search,without cookies,31,0.1361,0.6031
+search,without candy,31,0.2851,0.2979
+search,without soda,31,0.2591,0.3501
+search,umbrella instead of protein words,31,-0.4518,0.0236
+stock,before Wegovy (to June 2021),408,-0.0487,0.3259
+stock,Lilly only,1396,0.0173,0.5133
+stock,Novo only,1396,0.0797,0.0071
+stock,without the 10 biggest days,1386,0.0158,0.5602
+stock,first half,698,-0.0001,0.9981
+stock,second half,698,0.0887,0.0275
+stock,without bellring,1396,0.0092,0.7267
+stock,without simply_good,1396,0.0771,0.0068
+stock,without hershey,1396,0.0661,0.0139
+stock,without mondelez,1396,0.0629,0.0235
+stock,without pepsico,1396,0.0582,0.0345
+stock,treat stocks alone,1396,-0.0098,0.7038
+stock,protein stocks alone,1396,0.0621,0.023

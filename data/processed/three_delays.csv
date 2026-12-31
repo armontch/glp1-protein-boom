@@ -1,0 +1,16 @@
+test,a,b,delay_quarters,n,r,p
+L2,glp1_index,creep,0,26,0.1829,0.6873
+L2,glp1_index,creep,1,26,0.2071,0.5496
+L2,glp1_index,creep,2,26,0.2326,0.5054
+L2,glp1_index,creep,3,25,0.3269,0.3664
+L2,glp1_index,creep,4,24,0.3476,0.3387
+M2,creep,squeeze,0,21,0.2245,0.5119
+M2,creep,squeeze,1,21,0.1887,0.5791
+M2,creep,squeeze,2,21,0.1389,0.7508
+M2,creep,squeeze,3,21,0.1312,0.7516
+M2,creep,squeeze,4,21,0.2281,0.5621
+N,glp1_index,squeeze,0,19,-0.2092,0.5954
+N,glp1_index,squeeze,1,20,0.2568,0.5104
+N,glp1_index,squeeze,2,21,0.637,0.0605
+N,glp1_index,squeeze,3,21,0.764,0.0132
+N,glp1_index,squeeze,4,21,0.6454,0.0632

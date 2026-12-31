@@ -1,0 +1,131 @@
+{
+ "updated": "2026-12-31",
+ "metrics": {
+  "glanbia_eur": {
+   "value": 18.46,
+   "date": "2026-12-29",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "thg_gbp": {
+   "value": 0.4,
+   "date": "2026-12-29",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "bellring_usd": {
+   "value": 17.8,
+   "date": "2026-12-30",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "eurusd": {
+   "value": 1.0595,
+   "date": "2026-12-31",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "eu_whey_eur_t": {
+   "value": 24136.2596,
+   "date": "2026-10",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "us_whey_output_yoy": {
+   "value": 6.6274,
+   "date": "2026-10",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "protein_tilt": {
+   "value": 10.8198,
+   "date": "2026-10",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "dry_whey_usd_lb": {
+   "value": 0.93,
+   "date": "2026-12-18",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "chicken_price_yoy": {
+   "value": 1.4034,
+   "date": "2026-11",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "beef_price_yoy": {
+   "value": 3.2975,
+   "date": "2026-11",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "groceries_price_yoy": {
+   "value": 3.0629,
+   "date": "2026-11",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "beer_volume_yoy": {
+   "value": -3.4194,
+   "date": "2026-09",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "wine_volume_yoy": {
+   "value": -9.2557,
+   "date": "2026-09",
+   "checked": "2026-12-31",
+   "problem": "",
+   "old": false
+  },
+  "medicaid_glp1_m": {
+   "value": 1.9482,
+   "date": "2026-06",
+   "checked": "2026-12-27",
+   "problem": "",
+   "old": false
+  }
+ },
+ "valuation": [
+  {
+   "case": "Recovery",
+   "value_eur": 22.9,
+   "gap_pct": 24.1
+  },
+  {
+   "case": "Middle",
+   "value_eur": 18.9,
+   "gap_pct": 2.4
+  },
+  {
+   "case": "Squeeze",
+   "value_eur": 13.1,
+   "gap_pct": -29.2
+  }
+ ],
+ "calls": [
+  {
+   "date": "2026-12-26",
+   "asset": "Glanbia (GL9.IR)",
+   "price_eur": 18.55,
+   "call": "Wait",
+   "reason": "Preferred stock for the theme, but first-half 2027 whey costs are still higher. Buy below €20.20 if February guidance is good",
+   "review_on": "2027-02-24",
+   "since_pct": -0.5
+  }
+ ]
+}
